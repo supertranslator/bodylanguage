@@ -16,7 +16,7 @@ sharing, paywall, usage analytics, feedback buttons.
 
 | Path | What it is |
 |---|---|
-| `BodyLanguage.xcodeproj` | Open this in Xcode 26 and run on an iPhone (iOS 26). |
+| `BodyLanguage.xcodeproj` | Open this in Xcode 27 and run on an iPhone (iOS 27). |
 | `BodyLanguage/` | The app. Every file here is compiled into it. |
 | `BodyLanguage/Core/` | The analysis engine. Plain Foundation code, no Apple-only frameworks. |
 | `Package.swift`, `Tests/` | Lets the engine be unit-tested with `swift test`, on a Mac or on Linux. |

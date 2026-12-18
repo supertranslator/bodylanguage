@@ -13,14 +13,14 @@ struct HomeView: View {
                 Text("Body Language")
                     .font(.largeTitle.weight(.semibold))
                     .foregroundStyle(Brand.navy)
-                Text("Pick a clip of one person. The app learns how they normally look in that clip, then shows the moments where their face or head did something unusual.")
+                Text("Pick a video of one person. The app learns how they normally look in that clip, then shows the moments where their face or head did something unusual.")
                     .font(.body)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
             }
             Spacer()
             Button(action: chooseClip) {
-                Label("Choose a Clip", systemImage: "photo.on.rectangle")
+                Label("Choose a Video", systemImage: "video")
             }
             .buttonStyle(PrimaryActionButtonStyle())
 
